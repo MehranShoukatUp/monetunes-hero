@@ -1,0 +1,11 @@
+@theme {
+  --color-canvas: #09090b;
+  --color-surface: #151518;
+  --color-ink: #f5f4f6;
+  --color-muted: #a5a3ad;
+  --color-brand: #e5173e;
+  --color-brand-hover: #f32e54;
+  --color-line: #2a282f;
+  --font-display: 'Manrope Variable', sans-serif;
+  --font-sans: 'DM Sans Variable', sans-serif;
+}
